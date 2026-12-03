@@ -1,0 +1,9 @@
+Active app devices: 2620
+          feature   A    R   S  survey_n S/T  high (>=20%)
+      Show ticket 78%  99% 58%       562 45%          True
+       Departures 93%  94% 46%       311 41%          True
+       Buy ticket 45%  93% 53%       464 22%          True
+Disruption alerts 22% 100% 57%       214 13%         False
+   Journey search 30%  99% 38%       309 11%         False
+         Live map 28%  45% 67%       112  8%         False
+     SL-kort scan 14%  88% 19%        64  2%         False
