@@ -32,6 +32,32 @@ The June 2026 redesign broke the two things riders use every day: showing a tick
 
 Only three of today's features clear our 20% S/T line: Show ticket, Saved-stop departures and Buy ticket. Disruption alerts, Journey search and SL-kort scan are strategically important but not delivering (Liability).
 
+## From our FigJam board
+
+The analysis and strategy were built on a shared team board in FigJam. The images below are exported from my part of it. The full board is a private team workspace: [open on FigJam](https://www.figma.com/board/ExOWSXPoW9n38UbtWjYRq1/) (access on request).
+
+### Step 1 · What the data says
+
+Each dataset got its own analysis panel with a finding, a link to the brief and the chart behind it.
+
+| | |
+|---|---|
+| ![What each release changed](images/board/05-app-events-releases.png) **App events:** the June redesign broke weekly departures use | ![Ticket purchase funnel](images/board/06-app-events-purchase-funnel.png) **App events:** the purchase flow went from 3 to 6 steps; payment failures by month |
+| ![What riders use instead](images/board/07-survey-what-riders-use-instead.png) **Survey:** riders plan in Google Maps and pay by tapping a card | ![Where SL's sales costs go](images/board/08-purchases-sales-costs.png) **Purchases:** shops bring 36% of revenue but 80% of channel costs |
+| ![Support cases](images/board/09-support-cases.png) **Support cases:** lost SL-kort cards are the #1 reason riders contact SL | ![What reviews complain about](images/board/10-reviews-complaints.png) **Reviews:** the redesign created four new complaints |
+
+![Summary of the whole board](images/board/04-data-summary.png)
+
+### Step 2 · Where the features stand and where ours move them
+
+![Feature matrix before and after](images/board/01-feature-matrix-before-after.png)
+
+### Step 3 · Three features and the 18-month plan
+
+![Feature maps](images/board/02-feature-maps.png)
+
+![Roadmap, 18 months](images/board/03-roadmap-18-months.png)
+
 ## What's in this repo
 
 | Path | What |
@@ -41,6 +67,7 @@ Only three of today's features clear our 20% S/T line: Show ticket, Saved-stop d
 | [`docs/03-strategic-priorities.md`](docs/03-strategic-priorities.md) | SL's priorities with goals, measurable targets and evidence |
 | [`docs/04-feature-maps.md`](docs/04-feature-maps.md) | One course-format feature map per feature |
 | [`docs/05-workplan-and-roadmap.md`](docs/05-workplan-and-roadmap.md) | Product workplan, sequencing and the 18-month roadmap |
+| [`images/board/`](images/board/) | Analysis panels, feature matrix, feature maps and roadmap exported from the team FigJam board |
 | [`analysis/`](analysis/) | Python scripts that reproduce every number and chart |
 | [`results/`](results/) | Script output: key numbers and S/T per feature |
 | [`data/`](data/) | Where to put the course data pack (not included) |
